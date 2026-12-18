@@ -1,0 +1,52 @@
+<!doctype html>
+<title>New page</title>
+<style>
+  body { margin: 0; background: #f4f6fa; color: #1c2430; font-family: Segoe UI; line-height: 1.5 }
+  .wrap { max-width: 720px; margin: 56px auto 40px; padding: 0 24px }
+  .head { display: flex; align-items: center; gap: 18px; margin: 0 0 28px }
+  h1 { margin: 0; font-size: 34px; line-height: 1.2 }
+  .sub { margin: 2px 0 0; color: #5a6475 }
+  .find { display: flex; gap: 8px; margin: 0 0 34px }
+  .find input { flex: 1; font-size: 17px; padding: 9px 14px; border-radius: 8px; border-color: #b9c3d3 }
+  .find button { font-size: 16px; padding: 8px 20px; border-radius: 8px; border-color: #2563eb;
+    background: #2563eb; color: #fff }
+  h2 { font-size: 16px; margin: 0 0 10px }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 34px }
+  .links a { padding: 9px 16px; background: #fff; border: 1px solid #dde3ee; border-radius: 8px;
+    color: #1c2430; text-decoration: none }
+  table { width: 100%; border-collapse: collapse }
+  td { padding: 5px 8px; border-bottom: 1px solid #dde3ee }
+  td.k { width: 190px; font-weight: 600 }
+</style>
+<div class="wrap">
+  <div class="head">
+    <img src="../logo/logo.png" width="72" height="72">
+    <div>
+      <h1>4D Browser</h1>
+      <p class="sub">A test browser for the 4D Core engine. Every page remembers its history.</p>
+    </div>
+  </div>
+
+  <form class="find" action="https://html.duckduckgo.com/html/">
+    <input name="q" type="search" placeholder="Search the web">
+    <button>Search</button>
+  </form>
+
+  <h2>Things to try</h2>
+  <div class="links">
+    <a href="../pages/demo.html">Engine demo</a>
+    <a href="http://info.cern.ch/hypertext/WWW/TheProject.html">The first website</a>
+    <a href="https://en.wikipedia.org/wiki/Web_browser">Wikipedia: Web browser</a>
+    <a href="https://news.ycombinator.com/">Hacker News</a>
+    <a href="https://example.com/">example.com</a>
+  </div>
+
+  <h2>Keys</h2>
+  <table>
+    <tr><td class="k">Ctrl + L</td><td>address bar: an address or a search</td></tr>
+    <tr><td class="k">Alt + ← →</td><td>back and forward between pages</td></tr>
+    <tr><td class="k">← → or the timeline</td><td>back and forward in the time of this page</td></tr>
+    <tr><td class="k">Enter, End</td><td>continue from the past, return to now</td></tr>
+    <tr><td class="k">F5, Esc</td><td>reload, stop loading</td></tr>
+  </table>
+</div>

@@ -1,0 +1,27 @@
+<!doctype html>
+<title>Second page</title>
+<style>
+  body { margin: 40px auto; max-width: 640px; font-family: Georgia; font-size: 18px; line-height: 1.6 }
+  .clock { font-family: Consolas; font-size: 40px; margin: 0 }
+  table { width: 100%; border-collapse: collapse }
+  td, th { padding: 4px; border-bottom: 1px solid #ddd; text-align: left }
+</style>
+<h1>Time as data</h1>
+<p class="clock" id="clock"></p>
+<p>This counter runs by itself. Drag the timeline back: <i>it stops</i> and shows its earlier value.
+   Press <b>End</b> to return, and time goes on.</p>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td>← →</td><td>step through the versions</td></tr>
+  <tr><td>Enter</td><td>continue from the past</td></tr>
+  <tr><td>F5</td><td>reload the page</td></tr>
+</table>
+<ol><li>first</li><li>second</li><li>third</li></ol>
+<p><a href="demo.html">← Back</a></p>
+<script>
+  state.sec = 0
+  bind("#clock", function()
+    return ("%02d:%02d"):format(math.floor(state.sec / 60), state.sec % 60)
+  end)
+  every(1000, function() state.sec = state.sec + 1 end)
+</script>
